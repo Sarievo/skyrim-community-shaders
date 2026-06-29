@@ -530,7 +530,7 @@ void Upscaling::DataLoaded()
 
 void Upscaling::Load()
 {
-	*(uintptr_t*)&ptrD3D11CreateDeviceAndSwapChainUpscaling = SKSE::PatchIAT(hk_D3D11CreateDeviceAndSwapChainUpscaling, "d3d11.dll", "D3D11CreateDeviceAndSwapChain");
+    logger::info("[Upscaling] IAT patch skipped - CrossOver/Wine");
 }
 
 struct BSImageSpace_Init_FXAA
